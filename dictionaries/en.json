@@ -164,7 +164,93 @@
         }
     },
     "footer": {
-        "rights": "© 2024 Precise Accounting. All rights reserved."
+        "rights": "© 2024 Precise Accounting. All rights reserved.",
+        "privacy": "Privacy",
+        "terms": "Terms",
+        "cookieSettings": "Cookie settings",
+        "doNotSell": "Do Not Sell or Share",
+        "legalNav": "Legal"
+    },
+    "cookieConsent": {
+        "kicker": "Your privacy",
+        "title": "Cookies on this site",
+        "description": "We use necessary cookies to run the site. With your permission, we also use marketing cookies to measure visits and improve advertising.",
+        "privacyLink": "Privacy Policy",
+        "accept": "Accept all",
+        "reject": "Reject non-essential",
+        "customize": "Customize",
+        "panelTitle": "Cookie preferences",
+        "panelIntro": "Choose which cookies we may use. Necessary cookies stay on because the site cannot function without them.",
+        "necessaryTitle": "Necessary",
+        "necessaryText": "Required for language selection, security, and core site functions.",
+        "alwaysOn": "Always on",
+        "marketingTitle": "Marketing",
+        "marketingText": "Allows the Meta Pixel to measure visits and support advertising on Facebook and Instagram.",
+        "save": "Save preferences",
+        "close": "Close cookie preferences",
+        "gpcHonored": "Opt-out signal honored. Marketing cookies remain off."
+    },
+    "privacyPage": {
+        "title": "Privacy Policy",
+        "subtitle": "How Precise Accounting LLC handles information collected through this website.",
+        "updated": "Last updated: December 31, 2026",
+        "intro": "This notice explains what information we collect on proaccountingusa.com, why we collect it, and the choices available to you. It covers this website. Tax engagement terms are described separately on the Terms page.",
+        "sections": [
+            {
+                "title": "Who we are",
+                "paragraphs": [
+                    "Precise Accounting LLC, 283 Cranes Roost Blvd, Suite 27, Altamonte Springs, FL 32701. Email: contact@proaccountingusa.com. Phone: +1 (407) 966-7778."
+                ]
+            },
+            {
+                "title": "Information you send us",
+                "paragraphs": [
+                    "If you use the contact form, we receive the name, phone number, email address, business name, and service you select. We use that information to respond to your inquiry and provide the services you request.",
+                    "If you book a paid consultation or other service, payment is processed by Stripe. We receive payment confirmation and related billing details from Stripe. Card numbers are entered on Stripe’s checkout pages."
+                ]
+            },
+            {
+                "title": "Cookies and similar technologies",
+                "paragraphs": [
+                    "Necessary cookies and local storage keep the site working, including your language path and your cookie choice.",
+                    "Marketing cookies are used only if you accept them. The Meta Pixel may then record page visits and related technical data so we can measure advertising on Facebook and Instagram. If you reject non-essential cookies, the Pixel does not load.",
+                    "You can change your choice at any time with Cookie settings in the footer. If your browser sends a Global Privacy Control signal, we treat that as a request to keep marketing cookies off."
+                ]
+            },
+            {
+                "title": "Other services on this site",
+                "paragraphs": [
+                    "This site loads Inter fonts from Google Fonts, which means your browser requests font files from Google. Consultation booking may send you to Cal.com. Those services have their own privacy notices.",
+                    "Links to Instagram, Telegram, Facebook, WhatsApp, and Google Maps take you to those platforms."
+                ]
+            },
+            {
+                "title": "How we share information",
+                "paragraphs": [
+                    "We share information with service providers who help us operate the website, email, payments, and scheduling. If you allow marketing cookies, visit data may be shared with Meta through the Pixel.",
+                    "We do not sell personal information for money. Advertising measurement through the Meta Pixel can be considered sharing under some U.S. state privacy laws. Use Reject non-essential or Do Not Sell or Share to keep that sharing off."
+                ]
+            },
+            {
+                "title": "How long we keep information",
+                "paragraphs": [
+                    "Contact inquiries are kept as long as needed to respond and maintain business records. Payment records are kept as required for accounting and tax purposes. Cookie choices stay in your browser until you clear site data or change them."
+                ]
+            },
+            {
+                "title": "Your choices",
+                "paragraphs": [
+                    "You may request access to, correction of, or deletion of contact information you sent us, subject to records we must keep for legal or tax reasons. Email contact@proaccountingusa.com to make a request.",
+                    "You may also reject marketing cookies, use Cookie settings, or enable Global Privacy Control in a supporting browser."
+                ]
+            },
+            {
+                "title": "Contact",
+                "paragraphs": [
+                    "Questions about this notice can be sent to contact@proaccountingusa.com or mailed to the office address above."
+                ]
+            }
+        ]
     },
     "consultation": {
         "title": "Consultation Booking",

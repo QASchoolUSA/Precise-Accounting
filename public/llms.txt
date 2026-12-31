@@ -39,6 +39,7 @@
 - Guides: https://proaccountingusa.com/en/resources/guides/
 - Contact: https://proaccountingusa.com/en/contact/
 - Terms: https://proaccountingusa.com/en/terms/
+- Privacy: https://proaccountingusa.com/en/privacy/
 
 # Contact / consultation
 - Contact form and NAP: https://proaccountingusa.com/en/contact/
